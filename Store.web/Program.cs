@@ -67,7 +67,6 @@ namespace Store.web
             await dbInitializer.InitializerAsync();
                 
 
-            // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {
                 app.UseSwagger();
